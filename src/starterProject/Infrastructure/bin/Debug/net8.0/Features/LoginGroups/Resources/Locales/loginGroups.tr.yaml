@@ -1,0 +1,5 @@
+﻿LoginGroupDontExists: "Üzgünüz, böyle bir kullanıcı grubu bulunamadı."
+LoginGroupNameAlreadyExists: "Bu kullanıcı grubu adı zaten kullanımda. Lütfen farklı bir ad seçin."
+LoginGroupIsUsedCanNotBeDeleted: "Bu kullanıcı grubu başka kayıtlarla ilişkili olduğundan silinemez."
+AppPermissionDoesNotExists: "Üzgünüz, böyle bir uygulama yetkisi bulunamadı."
+TransactionCompletedSuccessfully: "İşleminiz başarıyla tamamlandı."
